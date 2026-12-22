@@ -1,12 +1,400 @@
 {
- "generatedAt": "2026-12-22T15:51:37.083937+00:00",
+ "generatedAt": "2026-12-22T15:55:45.597352+00:00",
  "fetchedAt": "2026-12-22T15:51:02.189Z",
  "counts": {
+  "점검": 21,
+  "이벤트": 47,
+  "상점": 50
+ },
+ "total": 118,
+ "cutoff": "2026-10-01",
+ "cutoffRule": "inclusive end date >= cutoff (open-ended items: start date)",
+ "countsBeforeCutoff": {
   "점검": 466,
   "이벤트": 633,
   "상점": 521
  },
- "total": 1620,
+ "excludedByCutoff": 1502,
+ "excludedOpenEndedStillListed": [
+  {
+   "cat": "이벤트",
+   "label": "진행중이벤트",
+   "id": 3520328,
+   "title": "신규/복귀 모험가님 어서 오세요! 웰컴 투 아라드 🐣",
+   "url": "https://dnfm.nexon.com/News/Event/View/3520328",
+   "start": "2026-08-13",
+   "text": "2026.8.13(목) ~ 별도 안내 시까지"
+  },
+  {
+   "cat": "이벤트",
+   "label": "진행중이벤트",
+   "id": 3520327,
+   "title": "(추가) 새내기 모험가 지원 🌱",
+   "url": "https://dnfm.nexon.com/News/Event/View/3520327",
+   "start": "2026-08-13",
+   "text": "2026.8.13(목) ~ 별도 안내 시까지"
+  },
+  {
+   "cat": "이벤트",
+   "label": "진행중이벤트",
+   "id": 1888364,
+   "title": "(추가) 아라드인 선발 상시 이벤트 진행 안내",
+   "url": "https://dnfm.nexon.com/News/Event/View/1888364",
+   "start": "2022-09-30",
+   "text": "2022.9.30(금) ~ 상시"
+  },
+  {
+   "cat": "상점",
+   "label": "판매중",
+   "id": 3520339,
+   "title": "(수정) 일반 패키지",
+   "url": "https://dnfm.nexon.com/News/Store/View/3520339",
+   "start": "2026-08-13",
+   "text": "2026.8.13(목) ~ 별도 안내 시까지"
+  },
+  {
+   "cat": "상점",
+   "label": "판매중",
+   "id": 3520338,
+   "title": "월정액 테라 충전",
+   "url": "https://dnfm.nexon.com/News/Store/View/3520338",
+   "start": "2026-08-13",
+   "text": "2026.8.13(목) ~ 별도 안내 시까지"
+  },
+  {
+   "cat": "상점",
+   "label": "판매중",
+   "id": 3520337,
+   "title": "(수정) 첫 충전 선물 💝",
+   "url": "https://dnfm.nexon.com/News/Store/View/3520337",
+   "start": "2026-08-13",
+   "text": "2026.8.13(목) ~ 별도 안내 시까지"
+  },
+  {
+   "cat": "상점",
+   "label": "판매중",
+   "id": 3515678,
+   "title": "앤티크 포인트 상점으로 오세요! ＜미들오션 캡틴＞ ⚓",
+   "url": "https://dnfm.nexon.com/News/Store/View/3515678",
+   "start": "2026-08-06",
+   "text": "2026.8.6(목) ~ 상시"
+  },
+  {
+   "cat": "상점",
+   "label": "판매중",
+   "id": 3473129,
+   "title": "앤티크 포인트 상점 신상품 입고!",
+   "url": "https://dnfm.nexon.com/News/Store/View/3473129",
+   "start": "2026-06-11",
+   "text": "2026.6.11(목) ~ 상시"
+  },
+  {
+   "cat": "상점",
+   "label": "판매중",
+   "id": 3473128,
+   "title": "신규 상급 아바타 📣",
+   "url": "https://dnfm.nexon.com/News/Store/View/3473128",
+   "start": "2026-06-11",
+   "text": "2026.6.11(목) ~ 상시"
+  },
+  {
+   "cat": "상점",
+   "label": "판매중",
+   "id": 3447835,
+   "title": "신규 상급 아바타 🚤",
+   "url": "https://dnfm.nexon.com/News/Store/View/3447835",
+   "start": "2026-05-28",
+   "text": "2026.5.28(목) ~ 상시"
+  },
+  {
+   "cat": "상점",
+   "label": "판매중",
+   "id": 3418527,
+   "title": "신규 상급 아바타 🐺",
+   "url": "https://dnfm.nexon.com/News/Store/View/3418527",
+   "start": "2026-04-09",
+   "text": "2026.4.9(목) ~ 상시"
+  },
+  {
+   "cat": "상점",
+   "label": "판매중",
+   "id": 3397819,
+   "title": "앤티크 포인트 상점 신상품 입고!",
+   "url": "https://dnfm.nexon.com/News/Store/View/3397819",
+   "start": "2026-03-12",
+   "text": "2026.3.12(목) ~ 상시"
+  },
+  {
+   "cat": "상점",
+   "label": "판매중",
+   "id": 3397818,
+   "title": "신규 상급 아바타 👕",
+   "url": "https://dnfm.nexon.com/News/Store/View/3397818",
+   "start": "2026-03-12",
+   "text": "2026.3.12(목) ~ 상시"
+  },
+  {
+   "cat": "상점",
+   "label": "판매중",
+   "id": 3309270,
+   "title": "신규 상급 아바타 🎄",
+   "url": "https://dnfm.nexon.com/News/Store/View/3309270",
+   "start": "2025-12-18",
+   "text": "2025.12.18(목) ~ 상시"
+  },
+  {
+   "cat": "상점",
+   "label": "판매중",
+   "id": 3225439,
+   "title": "(수정) 6차 레어 아바타 아크/다크나이트",
+   "url": "https://dnfm.nexon.com/News/Store/View/3225439",
+   "start": "2025-11-20",
+   "text": "2025.11.20(목) ~ 별도 안내 시까지"
+  },
+  {
+   "cat": "상점",
+   "label": "판매중",
+   "id": 3225436,
+   "title": "(수정) 6차 레어 아바타 기념 신상품 입고!",
+   "url": "https://dnfm.nexon.com/News/Store/View/3225436",
+   "start": "2025-11-20",
+   "text": "2025.11.20(목) ~ 별도 안내 시까지"
+  },
+  {
+   "cat": "상점",
+   "label": "판매중",
+   "id": 3224480,
+   "title": "(수정) 아라드 부스터 패키지 🚀",
+   "url": "https://dnfm.nexon.com/News/Store/View/3224480",
+   "start": "2025-11-20",
+   "text": "2025.11.20(목) ~ 별도 안내 시까지"
+  },
+  {
+   "cat": "상점",
+   "label": "판매중",
+   "id": 3186127,
+   "title": "앤티크 포인트 상점 신상품 입고!",
+   "url": "https://dnfm.nexon.com/News/Store/View/3186127",
+   "start": "2025-10-23",
+   "text": "2025.10.23(목) ~ 상시"
+  },
+  {
+   "cat": "상점",
+   "label": "판매중",
+   "id": 3050213,
+   "title": "앤티크 포인트 상점으로 오세요!",
+   "url": "https://dnfm.nexon.com/News/Store/View/3050213",
+   "start": "2025-07-24",
+   "text": "2025.7.24(목) ~ 상시"
+  },
+  {
+   "cat": "상점",
+   "label": "판매중",
+   "id": 2933384,
+   "title": "고스트 헌터 아바타 세트🧛",
+   "url": "https://dnfm.nexon.com/News/Store/View/2933384",
+   "start": "2025-06-05",
+   "text": "2025.6.5(목) ~ 상시"
+  },
+  {
+   "cat": "상점",
+   "label": "판매중",
+   "id": 2731033,
+   "title": "앤티크 포인트 상점으로 오세요!",
+   "url": "https://dnfm.nexon.com/News/Store/View/2731033",
+   "start": "2025-02-20",
+   "text": "2025.2.20(목) ~ 상시"
+  },
+  {
+   "cat": "상점",
+   "label": "판매중",
+   "id": 2715691,
+   "title": "앤티크 포인트 상점으로 오세요!",
+   "url": "https://dnfm.nexon.com/News/Store/View/2715691",
+   "start": "2025-01-23",
+   "text": "2025.1.23(목) ~ 상시"
+  },
+  {
+   "cat": "상점",
+   "label": "판매중",
+   "id": 2710570,
+   "title": "던닝맨 아바타 세트 🏃",
+   "url": "https://dnfm.nexon.com/News/Store/View/2710570",
+   "start": "2025-01-09",
+   "text": "2025.1.9(목) ~ 상시"
+  },
+  {
+   "cat": "상점",
+   "label": "판매중",
+   "id": 2677855,
+   "title": "신규 상급 아바타💕",
+   "url": "https://dnfm.nexon.com/News/Store/View/2677855",
+   "start": "2024-11-07",
+   "text": "2024.11.7(목) ~ 상시"
+  },
+  {
+   "cat": "상점",
+   "label": "판매중",
+   "id": 2604887,
+   "title": "앤티크 포인트 상점 신상품 등장!",
+   "url": "https://dnfm.nexon.com/News/Store/View/2604887",
+   "start": "2024-07-25",
+   "text": "2024.7.25(목) ~ 상시"
+  },
+  {
+   "cat": "상점",
+   "label": "판매중",
+   "id": 2562124,
+   "title": "판타지 코스프레 아바타 세트 💜",
+   "url": "https://dnfm.nexon.com/News/Store/View/2562124",
+   "start": "2024-05-09",
+   "text": "2024.5.9(목) ~ 상시"
+  },
+  {
+   "cat": "상점",
+   "label": "판매중",
+   "id": 2516505,
+   "title": "(수정) 앤티크 포인트 상점 신상품 등장!",
+   "url": "https://dnfm.nexon.com/News/Store/View/2516505",
+   "start": "2024-03-07",
+   "text": "2024.3.7(목) ~ 상시"
+  },
+  {
+   "cat": "상점",
+   "label": "판매중",
+   "id": 2486744,
+   "title": "신규 상급 아바타💓",
+   "url": "https://dnfm.nexon.com/News/Store/View/2486744",
+   "start": "2024-02-08",
+   "text": "2024.2.8(목) ~ 상시"
+  },
+  {
+   "cat": "상점",
+   "label": "판매중",
+   "id": 2460032,
+   "title": "(수정) 신규 상급 아바타💕",
+   "url": "https://dnfm.nexon.com/News/Store/View/2460032",
+   "start": "2024-01-04",
+   "text": "2024.1.4(목) ~ 상시"
+  },
+  {
+   "cat": "상점",
+   "label": "판매중",
+   "id": 2433203,
+   "title": "아이돌 아바타 세트 💗",
+   "url": "https://dnfm.nexon.com/News/Store/View/2433203",
+   "start": "2023-12-07",
+   "text": "2023.12.7(목) ~ 상시"
+  },
+  {
+   "cat": "상점",
+   "label": "판매중",
+   "id": 2358552,
+   "title": "(수정) 앤티크 포인트 상점 신상품 입고!",
+   "url": "https://dnfm.nexon.com/News/Store/View/2358552",
+   "start": "2023-11-23",
+   "text": "2023.11.23(목) ~ 상시"
+  },
+  {
+   "cat": "상점",
+   "label": "판매중",
+   "id": 2322623,
+   "title": "신규 상급 아바타💝",
+   "url": "https://dnfm.nexon.com/News/Store/View/2322623",
+   "start": "2023-11-02",
+   "text": "2023.11.2(목) ~ 상시"
+  },
+  {
+   "cat": "상점",
+   "label": "판매중",
+   "id": 2296309,
+   "title": "신규 상급 아바타",
+   "url": "https://dnfm.nexon.com/News/Store/View/2296309",
+   "start": "2023-10-05",
+   "text": "2023.10.5(목) ~ 상시"
+  },
+  {
+   "cat": "상점",
+   "label": "판매중",
+   "id": 2272377,
+   "title": "락밴드 아바타 세트 🎶",
+   "url": "https://dnfm.nexon.com/News/Store/View/2272377",
+   "start": "2023-09-07",
+   "text": "2023.9.7(목) ~ 상시"
+  },
+  {
+   "cat": "상점",
+   "label": "판매중",
+   "id": 2229293,
+   "title": "신규 상급 아바타 💖",
+   "url": "https://dnfm.nexon.com/News/Store/View/2229293",
+   "start": "2023-08-03",
+   "text": "2023.8.3(목) ~ 상시"
+  },
+  {
+   "cat": "상점",
+   "label": "판매중",
+   "id": 2205603,
+   "title": "(수정) 앤티크 포인트 상점 신상품 입고!",
+   "url": "https://dnfm.nexon.com/News/Store/View/2205603",
+   "start": "2023-07-20",
+   "text": "2023.7.20(목) ~ 상시"
+  },
+  {
+   "cat": "상점",
+   "label": "판매중",
+   "id": 2195988,
+   "title": "신규 상급 아바타 🌠",
+   "url": "https://dnfm.nexon.com/News/Store/View/2195988",
+   "start": "2023-07-06",
+   "text": "2023.7.6(목) ~ 상시"
+  },
+  {
+   "cat": "상점",
+   "label": "판매중",
+   "id": 2144484,
+   "title": "신규 상급 아바타 🌟",
+   "url": "https://dnfm.nexon.com/News/Store/View/2144484",
+   "start": "2023-06-08",
+   "text": "2023.6.8(목) ~ 상시"
+  },
+  {
+   "cat": "상점",
+   "label": "판매중",
+   "id": 2108745,
+   "title": "신규 상급 아바타✨",
+   "url": "https://dnfm.nexon.com/News/Store/View/2108745",
+   "start": "2023-05-04",
+   "text": "2023.5.4(목) ~ 상시"
+  },
+  {
+   "cat": "상점",
+   "label": "판매중",
+   "id": 2098069,
+   "title": "(추가) 앤티크 포인트 상점",
+   "url": "https://dnfm.nexon.com/News/Store/View/2098069",
+   "start": "2023-04-20",
+   "text": "2023.4.20(목) ~ 상시"
+  },
+  {
+   "cat": "상점",
+   "label": "판매중",
+   "id": 2081923,
+   "title": "신규 상급 아바타 ⭐",
+   "url": "https://dnfm.nexon.com/News/Store/View/2081923",
+   "start": "2023-04-06",
+   "text": "2023.4.6(목) ~ 상시"
+  },
+  {
+   "cat": "상점",
+   "label": "판매중",
+   "id": 2025623,
+   "title": "(추가) 새내기 모험가 아바타 🐣",
+   "url": "https://dnfm.nexon.com/News/Store/View/2025623",
+   "start": "2023-02-23",
+   "text": "2023.2.23(목) ~ 상시"
+  }
+ ],
  "skipped": [
   {
    "cat": "이벤트",
@@ -305,46 +693,6 @@
    "text": "2027.1.1(금) ~ 상시"
   },
   {
-   "cat": "이벤트",
-   "id": 3520328,
-   "title": "신규/복귀 모험가님 어서 오세요! 웰컴 투 아라드 🐣",
-   "url": "https://dnfm.nexon.com/News/Event/View/3520328",
-   "start": "2026-08-13",
-   "text": "2026.8.13(목) ~ 별도 안내 시까지"
-  },
-  {
-   "cat": "이벤트",
-   "id": 3520327,
-   "title": "(추가) 새내기 모험가 지원 🌱",
-   "url": "https://dnfm.nexon.com/News/Event/View/3520327",
-   "start": "2026-08-13",
-   "text": "2026.8.13(목) ~ 별도 안내 시까지"
-  },
-  {
-   "cat": "이벤트",
-   "id": 1888364,
-   "title": "(추가) 아라드인 선발 상시 이벤트 진행 안내",
-   "url": "https://dnfm.nexon.com/News/Event/View/1888364",
-   "start": "2022-09-30",
-   "text": "2022.9.30(금) ~ 상시"
-  },
-  {
-   "cat": "이벤트",
-   "id": 1785187,
-   "title": "(수정) 불타는 정열! 해변의 인연! 특판 던전&이벤트 상점!",
-   "url": "https://dnfm.nexon.com/News/Event/View/1785187",
-   "start": "2022-06-30",
-   "text": "2022년 6월 30일(목) ~"
-  },
-  {
-   "cat": "이벤트",
-   "id": 1659040,
-   "title": "(수정) 던전앤파이터 모바일 사전 다운로드 및 캐릭터 생성 이벤트 안내",
-   "url": "https://dnfm.nexon.com/News/Event/View/1659040",
-   "start": "2022-03-23",
-   "text": "2022년 3월 23일(수) 낮 12시 ~"
-  },
-  {
    "cat": "상점",
    "id": 3585685,
    "title": "앤티크 포인트 상점으로 오세요! ＜천상의 인도자＞ 🕊️",
@@ -359,342 +707,6 @@
    "url": "https://dnfm.nexon.com/News/Store/View/3566709",
    "start": "2026-10-22",
    "text": "2026.10.22(목) ~ 별도 안내 시까지"
-  },
-  {
-   "cat": "상점",
-   "id": 3520339,
-   "title": "(수정) 일반 패키지",
-   "url": "https://dnfm.nexon.com/News/Store/View/3520339",
-   "start": "2026-08-13",
-   "text": "2026.8.13(목) ~ 별도 안내 시까지"
-  },
-  {
-   "cat": "상점",
-   "id": 3520338,
-   "title": "월정액 테라 충전",
-   "url": "https://dnfm.nexon.com/News/Store/View/3520338",
-   "start": "2026-08-13",
-   "text": "2026.8.13(목) ~ 별도 안내 시까지"
-  },
-  {
-   "cat": "상점",
-   "id": 3520337,
-   "title": "(수정) 첫 충전 선물 💝",
-   "url": "https://dnfm.nexon.com/News/Store/View/3520337",
-   "start": "2026-08-13",
-   "text": "2026.8.13(목) ~ 별도 안내 시까지"
-  },
-  {
-   "cat": "상점",
-   "id": 3515678,
-   "title": "앤티크 포인트 상점으로 오세요! ＜미들오션 캡틴＞ ⚓",
-   "url": "https://dnfm.nexon.com/News/Store/View/3515678",
-   "start": "2026-08-06",
-   "text": "2026.8.6(목) ~ 상시"
-  },
-  {
-   "cat": "상점",
-   "id": 3473129,
-   "title": "앤티크 포인트 상점 신상품 입고!",
-   "url": "https://dnfm.nexon.com/News/Store/View/3473129",
-   "start": "2026-06-11",
-   "text": "2026.6.11(목) ~ 상시"
-  },
-  {
-   "cat": "상점",
-   "id": 3473128,
-   "title": "신규 상급 아바타 📣",
-   "url": "https://dnfm.nexon.com/News/Store/View/3473128",
-   "start": "2026-06-11",
-   "text": "2026.6.11(목) ~ 상시"
-  },
-  {
-   "cat": "상점",
-   "id": 3447835,
-   "title": "신규 상급 아바타 🚤",
-   "url": "https://dnfm.nexon.com/News/Store/View/3447835",
-   "start": "2026-05-28",
-   "text": "2026.5.28(목) ~ 상시"
-  },
-  {
-   "cat": "상점",
-   "id": 3418527,
-   "title": "신규 상급 아바타 🐺",
-   "url": "https://dnfm.nexon.com/News/Store/View/3418527",
-   "start": "2026-04-09",
-   "text": "2026.4.9(목) ~ 상시"
-  },
-  {
-   "cat": "상점",
-   "id": 3397819,
-   "title": "앤티크 포인트 상점 신상품 입고!",
-   "url": "https://dnfm.nexon.com/News/Store/View/3397819",
-   "start": "2026-03-12",
-   "text": "2026.3.12(목) ~ 상시"
-  },
-  {
-   "cat": "상점",
-   "id": 3397818,
-   "title": "신규 상급 아바타 👕",
-   "url": "https://dnfm.nexon.com/News/Store/View/3397818",
-   "start": "2026-03-12",
-   "text": "2026.3.12(목) ~ 상시"
-  },
-  {
-   "cat": "상점",
-   "id": 3309270,
-   "title": "신규 상급 아바타 🎄",
-   "url": "https://dnfm.nexon.com/News/Store/View/3309270",
-   "start": "2025-12-18",
-   "text": "2025.12.18(목) ~ 상시"
-  },
-  {
-   "cat": "상점",
-   "id": 3225439,
-   "title": "(수정) 6차 레어 아바타 아크/다크나이트",
-   "url": "https://dnfm.nexon.com/News/Store/View/3225439",
-   "start": "2025-11-20",
-   "text": "2025.11.20(목) ~ 별도 안내 시까지"
-  },
-  {
-   "cat": "상점",
-   "id": 3225436,
-   "title": "(수정) 6차 레어 아바타 기념 신상품 입고!",
-   "url": "https://dnfm.nexon.com/News/Store/View/3225436",
-   "start": "2025-11-20",
-   "text": "2025.11.20(목) ~ 별도 안내 시까지"
-  },
-  {
-   "cat": "상점",
-   "id": 3224480,
-   "title": "(수정) 아라드 부스터 패키지 🚀",
-   "url": "https://dnfm.nexon.com/News/Store/View/3224480",
-   "start": "2025-11-20",
-   "text": "2025.11.20(목) ~ 별도 안내 시까지"
-  },
-  {
-   "cat": "상점",
-   "id": 3186127,
-   "title": "앤티크 포인트 상점 신상품 입고!",
-   "url": "https://dnfm.nexon.com/News/Store/View/3186127",
-   "start": "2025-10-23",
-   "text": "2025.10.23(목) ~ 상시"
-  },
-  {
-   "cat": "상점",
-   "id": 3050213,
-   "title": "앤티크 포인트 상점으로 오세요!",
-   "url": "https://dnfm.nexon.com/News/Store/View/3050213",
-   "start": "2025-07-24",
-   "text": "2025.7.24(목) ~ 상시"
-  },
-  {
-   "cat": "상점",
-   "id": 2933384,
-   "title": "고스트 헌터 아바타 세트🧛",
-   "url": "https://dnfm.nexon.com/News/Store/View/2933384",
-   "start": "2025-06-05",
-   "text": "2025.6.5(목) ~ 상시"
-  },
-  {
-   "cat": "상점",
-   "id": 2731033,
-   "title": "앤티크 포인트 상점으로 오세요!",
-   "url": "https://dnfm.nexon.com/News/Store/View/2731033",
-   "start": "2025-02-20",
-   "text": "2025.2.20(목) ~ 상시"
-  },
-  {
-   "cat": "상점",
-   "id": 2715691,
-   "title": "앤티크 포인트 상점으로 오세요!",
-   "url": "https://dnfm.nexon.com/News/Store/View/2715691",
-   "start": "2025-01-23",
-   "text": "2025.1.23(목) ~ 상시"
-  },
-  {
-   "cat": "상점",
-   "id": 2710570,
-   "title": "던닝맨 아바타 세트 🏃",
-   "url": "https://dnfm.nexon.com/News/Store/View/2710570",
-   "start": "2025-01-09",
-   "text": "2025.1.9(목) ~ 상시"
-  },
-  {
-   "cat": "상점",
-   "id": 2677855,
-   "title": "신규 상급 아바타💕",
-   "url": "https://dnfm.nexon.com/News/Store/View/2677855",
-   "start": "2024-11-07",
-   "text": "2024.11.7(목) ~ 상시"
-  },
-  {
-   "cat": "상점",
-   "id": 2604887,
-   "title": "앤티크 포인트 상점 신상품 등장!",
-   "url": "https://dnfm.nexon.com/News/Store/View/2604887",
-   "start": "2024-07-25",
-   "text": "2024.7.25(목) ~ 상시"
-  },
-  {
-   "cat": "상점",
-   "id": 2562124,
-   "title": "판타지 코스프레 아바타 세트 💜",
-   "url": "https://dnfm.nexon.com/News/Store/View/2562124",
-   "start": "2024-05-09",
-   "text": "2024.5.9(목) ~ 상시"
-  },
-  {
-   "cat": "상점",
-   "id": 2516505,
-   "title": "(수정) 앤티크 포인트 상점 신상품 등장!",
-   "url": "https://dnfm.nexon.com/News/Store/View/2516505",
-   "start": "2024-03-07",
-   "text": "2024.3.7(목) ~ 상시"
-  },
-  {
-   "cat": "상점",
-   "id": 2486744,
-   "title": "신규 상급 아바타💓",
-   "url": "https://dnfm.nexon.com/News/Store/View/2486744",
-   "start": "2024-02-08",
-   "text": "2024.2.8(목) ~ 상시"
-  },
-  {
-   "cat": "상점",
-   "id": 2460032,
-   "title": "(수정) 신규 상급 아바타💕",
-   "url": "https://dnfm.nexon.com/News/Store/View/2460032",
-   "start": "2024-01-04",
-   "text": "2024.1.4(목) ~ 상시"
-  },
-  {
-   "cat": "상점",
-   "id": 2433203,
-   "title": "아이돌 아바타 세트 💗",
-   "url": "https://dnfm.nexon.com/News/Store/View/2433203",
-   "start": "2023-12-07",
-   "text": "2023.12.7(목) ~ 상시"
-  },
-  {
-   "cat": "상점",
-   "id": 2358552,
-   "title": "(수정) 앤티크 포인트 상점 신상품 입고!",
-   "url": "https://dnfm.nexon.com/News/Store/View/2358552",
-   "start": "2023-11-23",
-   "text": "2023.11.23(목) ~ 상시"
-  },
-  {
-   "cat": "상점",
-   "id": 2322623,
-   "title": "신규 상급 아바타💝",
-   "url": "https://dnfm.nexon.com/News/Store/View/2322623",
-   "start": "2023-11-02",
-   "text": "2023.11.2(목) ~ 상시"
-  },
-  {
-   "cat": "상점",
-   "id": 2296309,
-   "title": "신규 상급 아바타",
-   "url": "https://dnfm.nexon.com/News/Store/View/2296309",
-   "start": "2023-10-05",
-   "text": "2023.10.5(목) ~ 상시"
-  },
-  {
-   "cat": "상점",
-   "id": 2272377,
-   "title": "락밴드 아바타 세트 🎶",
-   "url": "https://dnfm.nexon.com/News/Store/View/2272377",
-   "start": "2023-09-07",
-   "text": "2023.9.7(목) ~ 상시"
-  },
-  {
-   "cat": "상점",
-   "id": 2229293,
-   "title": "신규 상급 아바타 💖",
-   "url": "https://dnfm.nexon.com/News/Store/View/2229293",
-   "start": "2023-08-03",
-   "text": "2023.8.3(목) ~ 상시"
-  },
-  {
-   "cat": "상점",
-   "id": 2205603,
-   "title": "(수정) 앤티크 포인트 상점 신상품 입고!",
-   "url": "https://dnfm.nexon.com/News/Store/View/2205603",
-   "start": "2023-07-20",
-   "text": "2023.7.20(목) ~ 상시"
-  },
-  {
-   "cat": "상점",
-   "id": 2195988,
-   "title": "신규 상급 아바타 🌠",
-   "url": "https://dnfm.nexon.com/News/Store/View/2195988",
-   "start": "2023-07-06",
-   "text": "2023.7.6(목) ~ 상시"
-  },
-  {
-   "cat": "상점",
-   "id": 2144484,
-   "title": "신규 상급 아바타 🌟",
-   "url": "https://dnfm.nexon.com/News/Store/View/2144484",
-   "start": "2023-06-08",
-   "text": "2023.6.8(목) ~ 상시"
-  },
-  {
-   "cat": "상점",
-   "id": 2108745,
-   "title": "신규 상급 아바타✨",
-   "url": "https://dnfm.nexon.com/News/Store/View/2108745",
-   "start": "2023-05-04",
-   "text": "2023.5.4(목) ~ 상시"
-  },
-  {
-   "cat": "상점",
-   "id": 2098069,
-   "title": "(추가) 앤티크 포인트 상점",
-   "url": "https://dnfm.nexon.com/News/Store/View/2098069",
-   "start": "2023-04-20",
-   "text": "2023.4.20(목) ~ 상시"
-  },
-  {
-   "cat": "상점",
-   "id": 2081923,
-   "title": "신규 상급 아바타 ⭐",
-   "url": "https://dnfm.nexon.com/News/Store/View/2081923",
-   "start": "2023-04-06",
-   "text": "2023.4.6(목) ~ 상시"
-  },
-  {
-   "cat": "상점",
-   "id": 2025623,
-   "title": "(추가) 새내기 모험가 아바타 🐣",
-   "url": "https://dnfm.nexon.com/News/Store/View/2025623",
-   "start": "2023-02-23",
-   "text": "2023.2.23(목) ~ 상시"
-  },
-  {
-   "cat": "상점",
-   "id": 1853985,
-   "title": "프리스트(남) 1차 레어 아바타",
-   "url": "https://dnfm.nexon.com/News/Store/View/1853985",
-   "start": "2022-08-31",
-   "text": "8.31(수) ~ 별도 안내 시까지"
-  },
-  {
-   "cat": "상점",
-   "id": 1785195,
-   "title": "귀검사(여) 1차 레어 아바타",
-   "url": "https://dnfm.nexon.com/News/Store/View/1785195",
-   "start": "2022-06-30",
-   "text": "6.30(목) ~ 별도 안내 시까지"
-  },
-  {
-   "cat": "상점",
-   "id": 1715816,
-   "title": "복귀 모험가 전용 시즌패스 (수정)",
-   "url": "https://dnfm.nexon.com/News/Store/View/1715816",
-   "start": "2022-04-28",
-   "text": "2022년 4월 28일(목) ~"
   }
  ]
 }

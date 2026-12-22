@@ -16,6 +16,8 @@ from bodytext import body_html
 
 KST = ZoneInfo('Asia/Seoul')
 BASE = 'https://dnfm.nexon.com'
+# Keep only items still ongoing on or after this date (inclusive end date >= cutoff).
+CUTOFF = datetime.date(2026, 10, 1)
 CATS = {
     'maintenance': ('점검', 'Notice'),
     'event_ongoing': ('이벤트', 'Event'),
@@ -182,7 +184,7 @@ def make_ics(items, generated):
          'CALSCALE:GREGORIAN', 'METHOD:PUBLISH',
          'X-WR-CALNAME:던파모바일 점검·이벤트·상점',
          'X-WR-TIMEZONE:Asia/Seoul',
-         'X-WR-CALDESC:' + esc('던전앤파이터 모바일 공지사항(점검), 이벤트, 칸나의 상점 일정'),
+         'X-WR-CALDESC:' + esc('던전앤파이터 모바일 공지사항(점검), 이벤트, 칸나의 상점 일정 (2026년 10월 이후 진행분)'),
          'REFRESH-INTERVAL;VALUE=DURATION:PT6H', 'X-PUBLISHED-TTL:PT6H']
     order = {'점검': 0, '이벤트': 1, '상점': 2}
     for it in sorted(items, key=lambda x: (x['start'], order[x['cat']], x['id'])):
@@ -233,7 +235,13 @@ def main():
         print('posts needing body:', len(jobs))
         return
     snap, items, skipped = build_items(a.data)
-    if len(items) < 50:
+    before = {c: sum(1 for i in items if i['cat'] == c) for c in ('점검', '이벤트', '상점')}
+    def inclusive_end(i):
+        e = i['end'] if i['end'] else i['start']  # open-ended items are placed on their start day
+        return max(e, i['start'])
+    excluded_by_cutoff = [i for i in items if inclusive_end(i) < CUTOFF]
+    items = [i for i in items if inclusive_end(i) >= CUTOFF]
+    if len(items) < 10:
         sys.exit(f'Only {len(items)} items parsed; refusing to overwrite calendar')
     generated = datetime.datetime.now(datetime.timezone.utc)
     os.makedirs(a.out, exist_ok=True)
@@ -241,10 +249,15 @@ def main():
     open(os.path.join(a.out, 'dnfm.ics'), 'w', encoding='utf-8', newline='').write(ics)
     counts = {c: sum(1 for i in items if i['cat'] == c) for c in ('점검', '이벤트', '상점')}
     report = dict(generatedAt=generated.isoformat(), fetchedAt=snap.get('fetchedAt'), counts=counts,
-                  total=len(items), skipped=skipped,
+                  total=len(items), cutoff=CUTOFF.isoformat(),
+                  cutoffRule='inclusive end date >= cutoff (open-ended items: start date)',
+                  countsBeforeCutoff=before,
+                  excludedByCutoff=len(excluded_by_cutoff),
+                  excludedOpenEndedStillListed=[dict(cat=i['cat'], label=i['label'], id=i['id'], title=i['title'], url=i['url'], start=i['start'].isoformat(), text=i.get('period_text')) for i in excluded_by_cutoff if i.get('open_ended') and i['label'] in ('진행중이벤트', '판매중')],
+                  skipped=skipped,
                   openEnded=[dict(cat=i['cat'], id=i['id'], title=i['title'], url=i['url'], start=i['start'].isoformat(), text=i.get('period_text')) for i in items if i.get('open_ended')])
     json.dump(report, open(os.path.join(a.out, 'report.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1, default=str)
-    print(json.dumps(dict(counts=counts, total=len(items), skipped=len(skipped)), ensure_ascii=False))
+    print(json.dumps(dict(counts=counts, total=len(items), skipped=len(skipped), beforeCutoff=before, excludedByCutoff=len(excluded_by_cutoff)), ensure_ascii=False))
 
 if __name__ == '__main__':
     main()
