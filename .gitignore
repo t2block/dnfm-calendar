@@ -1,0 +1,4 @@
+data/views/
+data/threads.json
+data/view_jobs.json
+__pycache__/

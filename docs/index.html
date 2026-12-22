@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>던파모바일 점검·이벤트·상점 캘린더</title>
+<style>
+ body{font-family:-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Malgun Gothic',sans-serif;max-width:760px;margin:40px auto;padding:0 16px;line-height:1.6;color:#222}
+ code{background:#f3f3f3;padding:2px 6px;border-radius:4px;word-break:break-all}
+ .url{display:block;font-size:1.05em;margin:8px 0}
+</style>
+</head>
+<body>
+<h1>던파모바일 점검·이벤트·상점 캘린더</h1>
+<p>던전앤파이터 모바일 공식 홈페이지의 <a href="https://dnfm.nexon.com/News/Notice">공지사항 &gt; 점검</a>, <a href="https://dnfm.nexon.com/News/Event">이벤트</a>, <a href="https://dnfm.nexon.com/News/Store">칸나의 상점</a> 게시글을 모아 만든 구독용 캘린더입니다.</p>
+
+<h2>구독 주소</h2>
+<code class="url">https://t2block.github.io/dnfm-calendar/dnfm.ics</code>
+<code class="url">webcal://t2block.github.io/dnfm-calendar/dnfm.ics</code>
+<ul>
+<li><b>구글 캘린더(PC)</b>: 다른 캘린더 옆 + → <i>URL로 추가</i> → 위 https 주소 붙여넣기</li>
+<li><b>네이버 캘린더(PC)</b>: 캘린더 추가/가져오기 메뉴의 <i>URL 구독</i>에 위 https 주소 붙여넣기</li>
+<li>휴대폰에서는 webcal 주소를 누르면 캘린더 앱 구독으로 연결될 수 있습니다.</li>
+</ul>
+
+<h2>표시 방식</h2>
+<ul>
+<li>각 항목은 시작일부터 종료일까지 종일 일정으로 이어져 표시됩니다.</li>
+<li>제목 앞의 [점검], [이벤트], [상점]으로 구분합니다.</li>
+<li>일정을 열면 설명과 링크 항목에 해당 게시글 주소가 있습니다.</li>
+<li>종료일이 없는 항목(상시, 별도 안내 시까지)은 시작일 하루만 등록되고 설명에 표시됩니다.</li>
+<li>점검은 점검 당일 하루 일정이며, 점검 시간은 설명에 적습니다.</li>
+</ul>
+
+<h2>갱신</h2>
+<p>GitHub Actions가 3시간마다 게시판을 다시 읽어 캘린더를 갱신합니다. 캘린더 앱이 구독 주소를 다시 읽는 주기는 앱마다 다릅니다.</p>
+<p>생성 정보: <a href="report.json">report.json</a></p>
+</body>
+</html>
